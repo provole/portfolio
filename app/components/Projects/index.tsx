@@ -7,16 +7,76 @@ import wordle from "@/public/wordle.png";
 import globalhub from "@/public/globalhub.png";
 import pd from "@/public/pd.png";
 import ejaarent from "@/public/ejaarent.png";
+import houseData from "@/public/house-data.png"
 import flight from "@/public/flight-tracker.png"
 import undernda from "@/public/undernda.png"
 
 export default function Projects() {
+    const houseDataVideoRef = useRef<HTMLVideoElement>(null);
     const flightVideoRef = useRef<HTMLVideoElement>(null);
     const underndaVideoRef = useRef<HTMLVideoElement>(null);
 
     return (
         <section id="projects" className="pt-16 md:pt-26 pb-32 !mt-0">
             <p className="block md:hidden text-gray-100 mb-2 tracking-wider font-bold">PROJECTS</p>
+            <Link
+                href="https://house-data.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block"
+            >
+                <div
+                    className="flex flex-col sm:flex-row items-start gap-6 rounded-lg md:hover:bg-green-500/5 py-6 px-0 md:px-4 transition-all duration-300 ease-in-out group cursor-pointer hover:shadow-lg"
+                    onMouseEnter={() => houseDataVideoRef.current?.play()}
+                    onMouseLeave={() => {
+                        if (houseDataVideoRef.current) {
+                            houseDataVideoRef.current.pause();
+                            houseDataVideoRef.current.currentTime = 0;
+                        }
+                    }}
+                >
+                    <div className="w-full sm:w-1/4 relative">
+                        <Image
+                            className="w-full h-full rounded-lg group-hover:opacity-0 transition-opacity duration-300 min-h-[120px] object-cover"
+                            src={houseData}
+                            alt=""
+                            width="600"
+                            height="600"
+                        />
+                        <video
+                            ref={houseDataVideoRef}
+                            className="absolute inset-0 w-full h-full rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 min-h-[120px] object-cover"
+                            loop
+                            muted
+                            playsInline
+                        >
+                            <source src="/house-data.mp4" type="video/mp4" />
+                        </video>
+                    </div>
+                    <div className="w-full sm:w-3/4">
+                        <div className="rounded-lg">
+                            <div className="flex items-center gap-2">
+                                <p className="text-green-200 hover:text-green-200 group-hover:text-green-200 dark:text-white dark:group-hover:text-white/70 dark:hover:text-white/70 transition-colors duration-300 ease-in-out">
+                                    UK House Prices
+                                </p>
+                                <div className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-green-200 dark:group-hover:text-green transition-transform duration-300 ease-in-out">
+                                    <CgArrowTopRight />
+                                </div>
+                            </div>
+                            <p className="text-sm mb-5 mt-2">
+                                An interactive heatmap of UK house prices built on HM Land Registry Price Paid Data, letting users explore prices by district from 1995 to 2026.
+                            </p>
+                            <ul className="flex flex-wrap gap-x-2 gap-y-3">
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Next.js</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">TypeScript</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Leaflet</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Recharts</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </Link>
+
             <Link
                 href="https://flight-tracker-uqgr.vercel.app/"
                 target="_blank"
