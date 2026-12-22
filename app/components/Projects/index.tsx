@@ -343,7 +343,7 @@ export default function Projects() {
                             </div>
                             <p className="text-sm mb-5 mt-2">
                                 EjaaRent is a modern rental platform for students and professionals in the UK, focused on the Leeds market.
-                                Users can browse properties, check availability, reserve online, and manage rental documents through an intuitive dashboard—streamlining the entire rental process for both local and international tenants.
+                                Users can browse properties, check availability, reserve online, and manage rental documents through an intuitive dashboard, streamlining the entire rental process for both local and international tenants.
                             </p>
                             <ul className="flex flex-wrap gap-x-2 gap-y-3">
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">React</li>
