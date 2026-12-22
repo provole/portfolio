@@ -303,8 +303,9 @@ export default function Projects() {
                                 Built with React and Next.js, using Headless WordPress as a content management system, the site delivers a clean design, optimised performance, and a flexible content structure for seamless updates. Focused on showcasing the agency&apos;s services, projects, and team, the site provides a polished and professional web presence.
                             </p>
                             <ul className="flex flex-wrap gap-x-2 gap-y-3">
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Next.js</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">React</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">WordPress</li>
-                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Sage</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">REST</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Tailwind CSS</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">SCSS</li>

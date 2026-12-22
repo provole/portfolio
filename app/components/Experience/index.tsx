@@ -26,7 +26,7 @@ export default function Experience() {
                                 </div>
                             </div>
                             <p className="text-sm mb-5 mt-4">
-                                Built and maintained several React websites for clients, focusing on clean code, performance, and user-friendly interfaces.
+                                Built full-stack web applications for a range of clients with Laravel and React, including a B2B marketplace with dashboards, real-time messaging and item trading.
                             </p>
                             <ul className="flex flex-wrap gap-x-2 gap-y-3">
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">React</li>
