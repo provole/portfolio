@@ -4,7 +4,7 @@ import Link from "next/link";
 export default function Experience() {
     return (
         <section id="experience" className="pt-8 md:pt-16 pb-16 !mt-0">
-            <p className="block md:hidden text-gray-100 mb-2 tracking-wider font-bold">EXPERIENCE</p>
+            <p className="block md:hidden text-heading mb-2 tracking-wider font-bold">EXPERIENCE</p>
             <Link
                 href="https://pragmaticdigital.co.uk"
                 target="_blank"
@@ -30,7 +30,7 @@ export default function Experience() {
                             </p>
                             <ul className="flex flex-wrap gap-x-2 gap-y-3">
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">React</li>
-                                <li className="bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">NextJS</li>
+                                <li className="bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Next.js</li>
                                 <li className="bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">PHP</li>
                                 <li className="bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Laravel</li>
                                 <li className="bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">WordPress</li>

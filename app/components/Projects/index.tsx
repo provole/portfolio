@@ -18,7 +18,7 @@ export default function Projects() {
 
     return (
         <section id="projects" className="pt-16 md:pt-26 pb-32 !mt-0">
-            <p className="block md:hidden text-gray-100 mb-2 tracking-wider font-bold">PROJECTS</p>
+            <p className="block md:hidden text-heading mb-2 tracking-wider font-bold">PROJECTS</p>
             <Link
                 href="https://house-data.vercel.app/"
                 target="_blank"
@@ -184,14 +184,13 @@ export default function Projects() {
                             <ul className="flex flex-wrap gap-x-2 gap-y-3">
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Next.js</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">TypeScript</li>
-                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">TailwindCSS</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Tailwind CSS</li>
                             </ul>
                         </div>
                     </div>
                 </div>
             </Link>
 
-            <p className="block md:hidden text-gray-100 mb-2 tracking-wider font-bold">PROJECTS</p>
             <Link
                 href="https://wordle-three-livid.vercel.app/"
                 target="_blank"
@@ -224,7 +223,7 @@ export default function Projects() {
                             <ul className="flex flex-wrap gap-x-2 gap-y-3">
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">React</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">TypeScript</li>
-                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">TailwindCSS</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Tailwind CSS</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">API</li>
                             </ul>
                         </div>
@@ -262,10 +261,10 @@ export default function Projects() {
                                 Built a dynamic marketplace platform with features like user dashboards, real-time business messaging, friend requests, and item trading. Designed to support seamless B2B interactions and empower users to connect, trade, and manage listings in one place.
                             </p>
                             <ul className="flex flex-wrap gap-x-2 gap-y-3">
-                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">NextJS</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Next.js</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Laravel</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Pusher</li>
-                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">TailwindCSS</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Tailwind CSS</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">JWT Auth</li>
                             </ul>
                         </div>
@@ -301,13 +300,13 @@ export default function Projects() {
                             </div>
                             <p className="text-sm mb-5 mt-2">
                                 Developed a modern marketing website for Pragmatic Digital, a web development agency.
-                                Built with React and Next.js, using Headless WordPress as a content management system, the site delivers a clean design, optimized performance, and a flexible content structure for seamless updates. Focused on showcasing the agency&apos;s services, projects, and team, the site provides a polished and professional web presence.
+                                Built with React and Next.js, using Headless WordPress as a content management system, the site delivers a clean design, optimised performance, and a flexible content structure for seamless updates. Focused on showcasing the agency&apos;s services, projects, and team, the site provides a polished and professional web presence.
                             </p>
                             <ul className="flex flex-wrap gap-x-2 gap-y-3">
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">WordPress</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Sage</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">REST</li>
-                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">TailwindCSS</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Tailwind CSS</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">SCSS</li>
                             </ul>
                         </div>
@@ -335,7 +334,7 @@ export default function Projects() {
                         <div className="rounded-lg">
                             <div className="flex items-center gap-2">
                                 <p className="text-green-200 hover:text-green-200 group-hover:text-green-200 dark:text-white dark:group-hover:text-white/70 dark:hover:text-white/70 transition-colors duration-300 ease-in-out">
-                                    Ejaarent
+                                    EjaaRent
                                 </p>
                                 <div className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-green-200 dark:group-hover:text-green transition-transform duration-300 ease-in-out">
                                     <CgArrowTopRight />
@@ -350,7 +349,7 @@ export default function Projects() {
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Redux</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Laravel</li>
                                 <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">SCSS</li>
-                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">TailwindCSS</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Tailwind CSS</li>
                             </ul>
                         </div>
                     </div>
