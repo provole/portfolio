@@ -13,7 +13,7 @@ export default function Experience() {
             >
                 <div className="flex flex-col sm:flex-row items-start gap-6 rounded-lg md:hover:bg-green-500/5 py-6 px-0 md:px-4 transition-all duration-300 ease-in-out group cursor-pointer hover:shadow-lg">
                     <div className="w-full sm:w-1/4">
-                        <p className="text-xs pt-1 tracking-widest">JUL 2021 - DEC 2026</p>
+                        <p className="text-xs pt-1 tracking-widest">JUN 2021 - DEC 2026</p>
                     </div>
                     <div className="w-full sm:w-3/4">
                         <div className="rounded-lg">
@@ -49,7 +49,7 @@ export default function Experience() {
             >
                 <div className="flex flex-col sm:flex-row items-start gap-6 rounded-lg md:hover:bg-green-500/5  py-6 px-0 md:px-4 transition-all duration-300 ease-in-out group cursor-pointer hover:shadow-lg">
                     <div className="w-full sm:w-1/4">
-                        <p className="text-xs pt-1 tracking-widest">SEPT 2016 - JULY 2021</p>
+                        <p className="text-xs pt-1 tracking-widest">JUL 2016 - JUN 2021</p>
                     </div>
                     <div className="w-full sm:w-3/4">
                         <div className="rounded-lg">
