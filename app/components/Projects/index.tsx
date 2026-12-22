@@ -7,6 +7,7 @@ import wordle from "@/public/wordle.png";
 import globalhub from "@/public/globalhub.png";
 import pd from "@/public/pd.png";
 import ejaarent from "@/public/ejaarent.png";
+import learnItOnline from "@/public/learn-it-online.png"
 import houseData from "@/public/house-data.png"
 import flight from "@/public/flight-tracker.png"
 import undernda from "@/public/undernda.png"
@@ -19,6 +20,49 @@ export default function Projects() {
     return (
         <section id="projects" className="pt-16 md:pt-26 pb-32 !mt-0">
             <p className="block md:hidden text-heading mb-2 tracking-wider font-bold">PROJECTS</p>
+            <Link
+                href="https://lms.learnitonline.co.uk/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block"
+            >
+                <div className="flex flex-col sm:flex-row items-start gap-6 rounded-lg md:hover:bg-green-500/5  py-6 px-0 md:px-4 transition-all duration-300 ease-in-out group cursor-pointer hover:shadow-lg">
+                    <div className="w-full sm:w-1/4">
+                        <Image
+                            className="w-full h-full object-cover rounded-lg"
+                            src={learnItOnline}
+                            alt=""
+                            width="600"
+                            height="600"
+                        />
+                    </div>
+                    <div className="w-full sm:w-3/4">
+                        <div className="rounded-lg">
+                            <p className="flex items-center gap-2 text-xs font-semibold tracking-widest mb-2 text-emerald-700 dark:text-accent"><span aria-hidden="true" className="w-6 h-px bg-current" />CLIENT</p>
+                            <div className="flex items-center gap-2">
+                                <p className="text-green-200 hover:text-green-200 group-hover:text-green-200 dark:text-white dark:group-hover:text-white/70 dark:hover:text-white/70 transition-colors duration-300 ease-in-out">
+                                    Learn It Online
+                                </p>
+                                <div className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-green-200 dark:group-hover:text-green transition-transform duration-300 ease-in-out">
+                                    <CgArrowTopRight />
+                                </div>
+                            </div>
+                            <p className="text-sm mb-5 mt-2">
+                                Built a learning management system for Learn It Online, a UK provider of CPD-certified training for mental health professionals. Learners can buy course subscriptions, work through SCORM courses and earn certificates, while organisations get their own white-label sites and detailed progress reporting.
+                            </p>
+                            <ul className="flex flex-wrap gap-x-2 gap-y-3">
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">React</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Redux</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">TypeScript</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Laravel</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">SCORM</li>
+                                <li className="bg-green-200 dark:bg-green-200 dark:bg-green-500/10 text-green px-4 py-1.5 text-xs rounded-full">Stripe</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </Link>
+
             <Link
                 href="https://house-data.vercel.app/"
                 target="_blank"
@@ -55,6 +99,7 @@ export default function Projects() {
                     </div>
                     <div className="w-full sm:w-3/4">
                         <div className="rounded-lg">
+                            <p className="flex items-center gap-2 text-xs font-semibold tracking-widest mb-2 text-foreground-light dark:text-foreground"><span aria-hidden="true" className="w-6 h-px bg-current" />PERSONAL</p>
                             <div className="flex items-center gap-2">
                                 <p className="text-green-200 hover:text-green-200 group-hover:text-green-200 dark:text-white dark:group-hover:text-white/70 dark:hover:text-white/70 transition-colors duration-300 ease-in-out">
                                     UK House Prices
@@ -113,6 +158,7 @@ export default function Projects() {
                     </div>
                     <div className="w-full sm:w-3/4">
                         <div className="rounded-lg">
+                            <p className="flex items-center gap-2 text-xs font-semibold tracking-widest mb-2 text-foreground-light dark:text-foreground"><span aria-hidden="true" className="w-6 h-px bg-current" />PERSONAL</p>
                             <div className="flex items-center gap-2">
                                 <p className="text-green-200 hover:text-green-200 group-hover:text-green-200 dark:text-white dark:group-hover:text-white/70 dark:hover:text-white/70 transition-colors duration-300 ease-in-out">
                                     Flight Tracker
@@ -170,6 +216,7 @@ export default function Projects() {
                     </div>
                     <div className="w-full sm:w-3/4">
                         <div className="rounded-lg">
+                            <p className="flex items-center gap-2 text-xs font-semibold tracking-widest mb-2 text-emerald-700 dark:text-accent"><span aria-hidden="true" className="w-6 h-px bg-current" />CLIENT</p>
                             <div className="flex items-center gap-2">
                                 <p className="text-green-200 hover:text-green-200 group-hover:text-green-200 dark:text-white dark:group-hover:text-white/70 dark:hover:text-white/70 transition-colors duration-300 ease-in-out">
                                     underNDA
@@ -209,6 +256,7 @@ export default function Projects() {
                     </div>
                     <div className="w-full sm:w-3/4">
                         <div className="rounded-lg">
+                            <p className="flex items-center gap-2 text-xs font-semibold tracking-widest mb-2 text-foreground-light dark:text-foreground"><span aria-hidden="true" className="w-6 h-px bg-current" />PERSONAL</p>
                             <div className="flex items-center gap-2">
                                 <p className="text-green-200 hover:text-green-200 group-hover:text-green-200 dark:text-white dark:group-hover:text-white/70 dark:hover:text-white/70 transition-colors duration-300 ease-in-out">
                                     Wordle
@@ -249,6 +297,7 @@ export default function Projects() {
                     </div>
                     <div className="w-full sm:w-3/4">
                         <div className="rounded-lg">
+                            <p className="flex items-center gap-2 text-xs font-semibold tracking-widest mb-2 text-emerald-700 dark:text-accent"><span aria-hidden="true" className="w-6 h-px bg-current" />CLIENT</p>
                             <div className="flex items-center gap-2">
                                 <p className="text-green-200 hover:text-green-200 group-hover:text-green-200 dark:text-white dark:group-hover:text-white/70 dark:hover:text-white/70 transition-colors duration-300 ease-in-out">
                                     GlobalHub
@@ -290,6 +339,7 @@ export default function Projects() {
                     </div>
                     <div className="w-full sm:w-3/4">
                         <div className="rounded-lg">
+                            <p className="flex items-center gap-2 text-xs font-semibold tracking-widest mb-2 text-emerald-700 dark:text-accent"><span aria-hidden="true" className="w-6 h-px bg-current" />CLIENT</p>
                             <div className="flex items-center gap-2">
                                 <p className="text-green-200 hover:text-green-200 group-hover:text-green-200 dark:text-white dark:group-hover:text-white/70 dark:hover:text-white/70 transition-colors duration-300 ease-in-out">
                                     Pragmatic Digital
@@ -333,6 +383,7 @@ export default function Projects() {
                     </div>
                     <div className="w-full sm:w-3/4">
                         <div className="rounded-lg">
+                            <p className="flex items-center gap-2 text-xs font-semibold tracking-widest mb-2 text-emerald-700 dark:text-accent"><span aria-hidden="true" className="w-6 h-px bg-current" />CLIENT</p>
                             <div className="flex items-center gap-2">
                                 <p className="text-green-200 hover:text-green-200 group-hover:text-green-200 dark:text-white dark:group-hover:text-white/70 dark:hover:text-white/70 transition-colors duration-300 ease-in-out">
                                     EjaaRent
